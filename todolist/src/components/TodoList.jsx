@@ -1,7 +1,7 @@
 import { useTodoContext } from "../context/TodoContext";
 
 export default function TodoList() {
-  const { todos, toggleTodo, deleteTodo } = useTodoContext();
+  const { todos } = useTodoContext();
 
   return (
     <ul>
